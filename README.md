@@ -40,10 +40,10 @@ Welcome to my Github! I am a passionate developer focused on creating decentrali
 
 ### 🤝 Connect with Me
 <p align="left">
-  <a href="https://x.com/ТВОЙ_НИК_В_ТВИТТЕРЕ" target="_blank">
+  <a href="https://x.com/takeshityt" target="_blank">
     <img src="https://img.shields.io/badge/X%20/%20Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
   </a>
-  <a href="https://t.me/ТВОЙ_НИК_В_ТЕЛЕГРАМЕ" target="_blank">
+  <a href="https://t.me/qbcnrg" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
